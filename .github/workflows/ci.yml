@@ -34,7 +34,7 @@ permissions:
 # Node version pinned here must track .node-version; pnpm/setup has no
 # node-version-file input.
 env:
-  NODE_VERSION: 22.22.3
+  NODE_VERSION: 26
 
 jobs:
   # PR-only. dorny/paths-filter answers from the API on a pull_request, so this job
